@@ -17,3 +17,8 @@
 [Link de acesso para Azure Boards](https://dev.azure.com/GD-Solutions/GD-Challenge-QA/_boards/board/t/GD-Challenge-QA%20Team/Backlog%20items)
 #### https://dev.azure.com/GD-Solutions/GD-Challenge-QA/_boards/board/t/GD-Challenge-QA%20Team/Backlog%20items
 
+---
+
+[Link de acesso para vídeo de execução dos testes](https://youtu.be/VrC5WDeNzwM)
+#### https://youtu.be/VrC5WDeNzwM
+
